@@ -5,6 +5,11 @@
 		"link": "https://jontopielski.itch.io/pillow-fight"
 	},
 	{
+		"name": "1,000,000 shrimp",
+		"image_location": "game-covers/one-million-shrimp.png",
+		"link": "https://jontopielski.itch.io/1000000-shrimp"
+	},
+	{
 		"name": "Thwack",
 		"image_location": "game-covers/thwack.png",
 		"link": "https://jontopielski.itch.io/thwack"
@@ -13,11 +18,6 @@
 		"name": "Feather Park",
 		"image_location": "game-covers/feather-park.png",
 		"link": "https://jontopielski.itch.io/feather-park"
-	},
-	{
-		"name": "orbo",
-		"image_location": "game-covers/orbo.png",
-		"link": "https://jontopielski.itch.io/orbo"
 	},
 	{
 		"name": "Into the Deep Web",
@@ -30,23 +30,23 @@
 		"link": "https://jontopielski.itch.io/oware"
 	},
 	{
-		"name": "The Lesser Evil",
-		"image_location": "game-covers/the-lesser-evil.png",
-		"link": "https://jontopielski.itch.io/the-lesser-evil"
-	},
-	{
 		"name": "Echo Chamber",
 		"image_location": "game-covers/echo-chamber.png",
 		"link": "https://jontopielski.itch.io/echo-chamber"
 	},
 	{
+		"name": "The Lesser Evil",
+		"image_location": "game-covers/the-lesser-evil.png",
+		"link": "https://jontopielski.itch.io/the-lesser-evil"
+	},
+	{
+		"name": "SQUARES",
+		"image_location": "game-covers/squares.png",
+		"link": "https://jontopielski.itch.io/squares"
+	},
+	{
 		"name": "Puzzle Sigma",
 		"image_location": "game-covers/puzzle-sigma.png",
 		"link": "https://jontopielski.itch.io/puzzle-sigma"
-	},
-	{
-		"name": "Flipjack",
-		"image_location": "game-covers/flipjack.png",
-		"link": "https://prifurin.itch.io/flipjack"
 	}
 ]

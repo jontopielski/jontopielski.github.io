@@ -15,6 +15,11 @@
 		"link": "https://jontopielski.itch.io/candy-bag"
 	},
 	{
+		"name": "Flipjack",
+		"image_location": "game-covers/flipjack.png",
+		"link": "https://prifurin.itch.io/flipjack"
+	},
+	{
 		"name": "Castle Game Jam Text Adventure",
 		"image_location": "game-covers/castle-game-jam-text-adventure.png",
 		"link": "https://jontopielski.itch.io/castle-game-jam-text-adventure"
@@ -23,6 +28,11 @@
 		"name": "Cats on Mars",
 		"image_location": "game-covers/cats-on-mars.png",
 		"link": "https://jontopielski.itch.io/cats-on-mars"
+	},
+	{
+		"name": "orbo",
+		"image_location": "game-covers/orbo.png",
+		"link": "https://jontopielski.itch.io/orbo"
 	},
 	{
 		"name": "Hearts Ablaze",
@@ -38,15 +48,5 @@
 		"name": "Portal Bot",
 		"image_location": "game-covers/portal-bot.png",
 		"link": "https://jontopielski.itch.io/portal-bot"
-	},
-	{
-		"name": "Cave Buster",
-		"image_location": "game-covers/cave-buster.png",
-		"link": "https://jontopielski.itch.io/cave-buster"
-	},
-	{
-		"name": "This Call May Be Recorded",
-		"image_location": "game-covers/this-call-may-be-recorded.png",
-		"link": "https://jontopielski.itch.io/this-call-may-be-recorded"
 	}
 ]
