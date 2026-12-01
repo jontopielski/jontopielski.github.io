@@ -81,6 +81,7 @@ body {
   margin-top: 0px;
   margin-right: 25px;
   float: left;
+  border: 4px solid #583F80;
 }
 
 #blogPost {
