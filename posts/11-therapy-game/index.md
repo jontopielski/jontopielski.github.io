@@ -4,7 +4,7 @@ title: The making of my "microtherapy" game
 date: March 12 2025
 ---
 <h1 style="margin-bottom: 0px;">The making of my "microtherapy" game</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">March 12 2025</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">March 12 2025</h3>
 
 Last week, I released a game with the wordy title, [microtherapy for when you overthink a comment you made](https://jontopielski.itch.io/microtherapy). In it, you answer a few questions, receive some insights, and then draw and purge an embarassing comment you might have said from your mind.
 

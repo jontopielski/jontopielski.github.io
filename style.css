@@ -1,9 +1,31 @@
+@font-face {
+  font-family: "RiiFont";
+  src: url("./fonts/RiiMonakaBLt.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "RiiScript";
+  src: url("./fonts/RiiTN_R.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
 body {
-  background-color: #203853;
-  color: #e6e5e0;
-  font-family: "Kreon";
+  background-color: #472B63;
+  color: #D4BBEB;
+  font-family: "RiiFont";
+  /* font-family: "Kreon"; */
   padding: 10px 20px;
   margin: 0px;
+  letter-spacing: -1.0px;
+}
+
+.apple:hover {
+  content: url("etc/AppleBite.png");
 }
 
 .wrapper {
@@ -12,12 +34,12 @@ body {
 }
 
 .header {
-  border-bottom: 2px dashed #e6e5e0;
+  /* border-bottom: 2px dashed #D4BBEB; */
   width: 100%;
   display: flex;
   align-items: flex-end;
   justify-content: left;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .header li {
@@ -28,20 +50,18 @@ body {
 
 .header a {
   margin-right: 15px;
-  color: #e6e5e0;
+  color: #D4BBEB;
   text-decoration: none;
+  transition: color 0.25s ease-in-out;
+}
+
+.header a:hover {
+  margin-right: 15px;
+  color: #737DD6;
 }
 
 .header img {
   vertical-align: middle;
-}
-
-.navs {
-  transition: color 0.0s ease;
-}
-
-.navs:hover {
-  color: #e8cb8e;
 }
 
 .header ul {
@@ -70,7 +90,7 @@ body {
 
 #blogPost a {
   font-weight: normal;
-  color: #c29f2d;
+  color: #737DD6;
 }
 
 #blogLinks {
@@ -83,7 +103,7 @@ body {
 }
 
 .blogDate {
-  color: #e8cb8e;
+  color: #737DD6;
   font-size: 18px;
   min-width: 140px;
   margin: 0px;
@@ -97,39 +117,61 @@ body {
 #blogLinks a {
   font-size: 20px;
   font-weight: normal;
-  color: #e6e5e0;
+  color: #D4BBEB;
   text-underline-offset: 4px;
-  text-decoration: underline 2px dotted #c29f2d;
+  /* text-decoration: underline 2px dotted #737DD6; */
+  text-decoration: underline 2px dashed #737DD6;
 }
 
 .link {
   font-size: 18px;
-  color: #e6e5e0;
+  color: #D4BBEB;
   text-underline-offset: 4px;
-  text-decoration: underline 2px dotted #c29f2d;
+  line-height: 1.5;
+  /* text-decoration: none; */
+  text-decoration: underline 2px dashed #737DD6;
+}
+
+.link:hover {
+  color: #737DD6;
+  transition: color 0.25s ease-in-out;
 }
 
 #title {
-  color: #e6e5e0;
+  color: #D4BBEB;
   text-decoration: none;
 }
 
 #introDiv a {
-  color: #e6e5e0;
+  color: #D4BBEB;
+  text-decoration: underline 2px dashed #737DD6;
+  text-underline-offset: 2px;
+}
+
+.email {
+  font-family: "RiiScript";
 }
 
 #introDiv p, li {
   font-size: 20px;
-  color: #e3deac;
+  color: #737DD6;
   line-height: 1.5;
   margin-top: 5px;
   margin-bottom: 5px;
   list-style-type: square;
 }
 
+.press {
+  letter-spacing: -2.0px;
+}
+
+#introDiv ul {
+  margin-top: 0px;
+}
+
 #introDiv h2 {
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
 
 .grid {
@@ -147,7 +189,7 @@ body {
 .preview {
   margin: 0px auto;
   width: 100%;
-  height: 22.5vh;
+  height: 20.0vh;
 	background-position: center;
 	background-size: cover;
   transition: transform .1s;
@@ -171,7 +213,7 @@ body {
 }
 
 .gridContainer center {
-  margin-top: 5px;
+  margin-top: 7.5px;
 }
 
 .socials {

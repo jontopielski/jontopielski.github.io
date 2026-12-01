@@ -4,7 +4,7 @@ title: Focus on health, not productivity tricks
 date: May 10 2023
 ---
 <h1 style="margin-bottom: 0px;">Focus on health, not productivity tricks</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">May 10 2023</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">May 10 2023</h3>
 
 For the first time in a long time, my brain feels like it’s actually working as intended. If I tell myself I need to buy toothpaste tomorrow, tomorrow comes, and I can recall that I need to buy toothpaste. Little things don’t seem to fall through the cracks anymore and I feel like I’m paying attention a lot more to everything going on around me.
 

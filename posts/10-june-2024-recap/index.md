@@ -4,7 +4,7 @@ title: June 2024 Recap
 date: July 5 2024
 ---
 <h1 style="margin-bottom: 0px;">June 2024 Recap</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">July 5 2024</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">July 5 2024</h3>
 
 I managed to release my first Playdate project, [The Sweetest Sound](https://jontopielski.itch.io/the-sweetest-sound), which is a short [Pulp](https://play.date/pulp/) game about remembering names. I also released [Pillow Fight](https://jontopielski.itch.io/pillow-fight) earlier in June, which I discussed in my last monthly recap.
 

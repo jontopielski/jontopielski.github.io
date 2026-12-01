@@ -4,7 +4,7 @@ title: Advice I've gotten from other game devs
 date: April 22 2023
 ---
 <h1 style="margin-bottom: 0px;">Advice I've gotten from other game devs</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">April 22 2023</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">April 22 2023</h3>
 
 I’m a bit shameless when it comes to reaching out to people over email or twitter and hoping for a reply. I often don’t get a response but when I do, it’s usually exactly the thing I needed to push past whatever I’m stuck on.
 

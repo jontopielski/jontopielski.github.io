@@ -4,7 +4,7 @@ title: Ludum Dare 50 retrospective
 date: April 27 2022
 ---
 <h1 style="margin-bottom: 0px;">Ludum Dare 50 retrospective</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">April 27 2022</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">April 27 2022</h3>
 
 Since my [first ever game jam](https://jontopielski.itch.io/retrorunner) roughly 3 years ago, I’ve learned a lot. And yet, things still don’t seem to be getting much easier. Shouldn’t they be getting easier?
 

@@ -4,7 +4,7 @@ title: Pixel art journey
 date: March 3 2022
 ---
 <h1 style="margin-bottom: 0px;">Pixel art journey</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">March 3 2022</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">March 3 2022</h3>
 
 I’m frustrated with being mediocre at art and depending on others. If I’m going to be successful as a game developer and jack-of-all-trades kind of guy, I need to improve my art skills. That’s why this month, art was my primary focus. These are some of the pieces I’m most proud of:
 

@@ -4,7 +4,7 @@ title: Joining a 3-month programming retreat
 date: Oct 11 2023
 ---
 <h1 style="margin-bottom: 0px;">Joining a 3-month programming retreat</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">October 11 2023</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">October 11 2023</h3>
 
 I recently joined a 3-month programming retreat called [Recurse Center](https://www.recurse.com/). It's basically a bunch of people in a room (or online) all hacking away on their personal projects and it's been great so far! In this post I'll talk a bit about the program and how it's been helpful.
 

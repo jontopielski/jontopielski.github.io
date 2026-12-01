@@ -4,7 +4,7 @@ title: May 2024 Recap
 date: June 17 2024
 ---
 <h1 style="margin-bottom: 0px;">May 2024 Recap</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">June 17 2024</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">June 17 2024</h3>
 
 Over the month of May and part of June, I worked on and finally released [Pillow Fight](https://jontopielski.itch.io/pillow-fight), a short deckbuilding game about sleep. At ~6 months of development time, it is the longest I've spent on a single project, even though it's still quite small (and free).
 

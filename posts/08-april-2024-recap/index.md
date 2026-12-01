@@ -4,7 +4,7 @@ title: April 2024 Recap
 date: May 11 2024
 ---
 <h1 style="margin-bottom: 0px;">April 2024 Recap</h1>
-<h3 style="color: #97a9c4; margin-top: 0px;">May 11 2024</h3>
+<h3 style="color: #737DD6; margin-top: 0px;">May 11 2024</h3>
 
 April was my return to game dev after a 2-month hiatus while I moved back to San Francisco. I returned for Ludum Dare and released a tiny desktop pet called [Desktop Daemon](https://jontopielski.itch.io/desktop-daemon).
 
