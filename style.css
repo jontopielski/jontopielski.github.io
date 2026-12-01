@@ -22,6 +22,8 @@ body {
   padding: 10px 20px;
   margin: 0px;
   letter-spacing: -1.0px;
+  background-image: url("etc/DotPattern.png");
+  background-repeat: repeat;
 }
 
 .apple:hover {
@@ -31,6 +33,10 @@ body {
 .wrapper {
   width: min(1400px, 100%);
   margin: 0px auto;
+  background-color: #472B63;
+  margin-top: 15px;
+  padding: 0px 30px 10px 30px;
+  border: 4px dashed #583F80;
 }
 
 .header {
@@ -100,6 +106,7 @@ body {
 
 #blogLinks li {
   list-style: none;
+  line-height: 1;
 }
 
 .blogDate {
@@ -150,6 +157,8 @@ body {
 
 .email {
   font-family: "RiiScript";
+  text-decoration: underline 2px dashed #737DD6;
+  text-underline-offset: 4px;
 }
 
 #introDiv p, li {
@@ -193,6 +202,7 @@ body {
 	background-position: center;
 	background-size: cover;
   transition: transform .1s;
+  border: 4px solid #583F80;
 }
 
 .preview:hover {
@@ -206,6 +216,7 @@ body {
 	background-position: center;
 	background-size: cover;
   transition: transform .1s;
+  border: 4px solid #583F80;
 }
 
 .smallPreview:hover {
